@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101214">
+  <meta name="description" content="اكتشف طبيبي وفعّل إشعارات إطلاق التطبيق.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>طبيبي | قريبًا</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3.5 34 9v10.5c0 8-5.7 13.4-14 17-8.3-3.6-14-9-14-17V9L20 3.5Z"/><path d="M10.5 21h5l2.8-6.5 4.1 12 3.2-7H30"/></svg><span>طبيبي</span></a>
+    <a class="nav-cta" href="#notify" data-register>التسجيل المسبق <span>←</span></a>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="halo" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><i></i> قريبًا على هاتفك</div>
+        <h1>رعايتك الصحية<br><em>في مكان واحد</em></h1>
+        <p>اكتشف طبيبي، مساعدك الصحي الرقمي. فعّل إشعارات الموقع ليصلك خبر إتاحة التطبيق.</p>
+        <a class="primary" href="#notify" data-register>التسجيل المسبق <span>←</span></a>
+        <div class="goal"><strong>قريبًا</strong><span>إشعار واحد عند إطلاق التطبيق</span></div>
+      </div>
+      <div class="device" aria-hidden="true">
+        <div class="phone">
+          <div class="notch"></div>
+          <div class="phone-screen">
+            <svg class="phone-logo" viewBox="0 0 40 40" fill="none"><path d="M20 3.5 34 9v10.5c0 8-5.7 13.4-14 17-8.3-3.6-14-9-14-17V9L20 3.5Z"/><path d="M10.5 21h5l2.8-6.5 4.1 12 3.2-7H30"/></svg>
+            <b>طبيبي</b><small>مساحتك الصحية</small>
+            <div class="wave">▂ ▄ ▆ ▃ ▇ ▅ ▂ ▆ ▃ ▅ ▂</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="features" id="features">
+      <div class="section-heading reveal"><div class="eyebrow">اكتشف التطبيق</div><h2>كل ما تحتاجه مع طبيبي</h2></div>
+      <div class="grid">
+        <article class="card reveal"><span class="icon">◉</span><h3>طبيبي لايف</h3><p>تحدث مع المساعد الصحي بالصوت.</p></article>
+        <article class="card reveal"><span class="icon">✚</span><h3>دليل الأدوية</h3><p>ابحث عن معلومات الأدوية.</p></article>
+        <article class="card reveal"><span class="icon">◷</span><h3>تذكيرات الأدوية</h3><p>نظّم مواعيد أدويتك وإشعاراتها.</p></article>
+        <article class="card reveal"><span class="icon">⌁</span><h3>تحليل الصور</h3><p>استعرض نتائج التحاليل بمساعدة الذكاء الاصطناعي.</p></article>
+        <article class="card reveal"><span class="icon">⌖</span><h3>صيدليات قريبة</h3><p>ابحث عن الصيدليات في منطقتك.</p></article>
+        <article class="card reveal"><span class="icon">♡</span><h3>متابعتي الصحية</h3><p>نظّم متابعتك الصحية في مكان واحد.</p></article>
+      </div>
+    </section>
+    <section class="register reveal" id="notify">
+      <h2>التسجيل المسبق</h2>
+      <button class="primary" id="enable-notifications" type="button">التسجيل المسبق <span>←</span></button>
+      <p class="notify-note">فعّل الإشعارات لتصلك رسالة عندما يصبح التطبيق متاحًا.</p>
+      <p id="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>طبيبي · مساعد صحي رقمي. المعلومات لا تغني عن استشارة الطبيب.</footer>
+</body>
+</html>
